@@ -1,33 +1,27 @@
-> ## 🤔 What is this template all about?
+> ## What is this template all about?
 >
-> - This template can be used as a base layer for ReactJS UI projects.
-> - Make the project easy to maintain with **7 issue templates**.
-> - Quick-start documentation with an extraordinary README structure.
-> - Manage issues with **20 issue labels**.
-> - Make _community healthier_ with all the guides like code of conduct, contributing, support, security...
-> - Learn more with the [official GitHub guide on creating repositories from a template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template).
-> - To start using it, click **[Use this template](https://github.com/IQKV/standard-ui-mantine-project-layout/generate)** to create your new repository.
+> A production-ready starter kit that comes with the routine checks already in place — CI build, commit-message and pull-request title validation, and automated dependency updates. It lets you start from working functionality rather than wiring the basics from scratch.
 
 ---
 
-# 🚀 iQ Key Value Mantine UI Project Layout
+# iQ Key Value Mantine UI Project Layout
 
-## 📜 Description
+## Description
 
 React + TypeScript + Vite + TanStack Router + Mantine UI Template
 
 > A modern, feature-rich template for building scalable React applications with the latest tools and best practices.
 
-## 🔑 Key Features
+## Key Features
 
-### 🚀 **Core Technologies**
+### **Core Technologies**
 
 - **React 19** - Latest React with concurrent features and improved performance
-- **Vite 8** - Lightning-fast development with instant HMR and optimized builds
+- **Vite 9** - Lightning-fast development with instant HMR and optimized builds
 - **TypeScript 5.9** - Type-safe development with strict configuration
 - **PNPM** - Fast, disk space efficient package manager
 
-### 🎨 **UI & Styling**
+### **UI & Styling**
 
 - **Mantine UI 8** - Modern React components library with comprehensive theming
 - **Mantine Notifications** - Toast notification system
@@ -38,24 +32,24 @@ React + TypeScript + Vite + TanStack Router + Mantine UI Template
 - **Lottie Web** - High-quality animations
 - **Loading States** - Initial page loader + automatic navigation progress bar
 
-### 🔄 **State Management & Data**
+### **State Management & Data**
 
 - **TanStack Router** - Type-safe file-based routing with code splitting and search params
 - **TanStack Query** - Powerful data synchronization and caching
 - **Axios** - Promise-based HTTP client for API calls
 - **React Hook Form + Zod** - Type-safe form validation and management
-  -️ **Zustand** - Lightweight state management with Immer support
+  - **Zustand** - Lightweight state management with Immer support
 - **JS Cookie** - Simple cookie management
 - **nuqs** - Type-safe URL search params state management
 - **jwt-decode** - JWT token decoding
 
-### 🌐 **Internationalization & Accessibility**
+### **Internationalization & Accessibility**
 
 - **Lingui 5** - Modern i18n framework with macro support and pluralization
-  -️ **Locales: English, Russian, Italian** - PO-based catalogs with dynamic loading
+  - **Locales: English, Russian, Italian** - PO-based catalogs with dynamic loading
 - **Cookie-based locale detection** - Persists user language preference
 
-### 🧪 **Testing & Quality**
+### **Testing & Quality**
 
 - **Vitest** - Fast unit testing with coverage reports and UI
 - **Playwright** - Reliable end-to-end testing (Chromium, Firefox, WebKit)
@@ -63,7 +57,7 @@ React + TypeScript + Vite + TanStack Router + Mantine UI Template
 - **Testing Library** - Simple and complete testing utilities for React
 - **Architecture tests** - FSD boundary enforcement via `src/architecture.test.ts`
 
-### 🔍 **Code Quality & Development**
+### **Code Quality & Development**
 
 - **OxLint** - Ultra-fast linting with type-aware rules
 - **OxFmt** - Fast opinionatted code formatting
@@ -72,7 +66,7 @@ React + TypeScript + Vite + TanStack Router + Mantine UI Template
 - **Commitlint** - Conventional commit message validation
 - **Knip** - Dead code elimination and dependency analysis
 
-### 👷 **DevOps & Automation**
+### **DevOps & Automation**
 
 - **GitHub Actions** - CI/CD workflows for build, test, and PR validation
 - **Dependabot** - Automated dependency updates and security monitoring
@@ -80,14 +74,14 @@ React + TypeScript + Vite + TanStack Router + Mantine UI Template
 - **Docker Compose** - Local SonarQube instance for code quality analysis
 - **SonarQube** - Code quality and security analysis
 
-### 🏗️ **Architecture & Patterns**
+### **Architecture & Patterns**
 
 - **Feature-Sliced Design** - Scalable frontend architecture methodology
 - **Runtime Config** - `public/config.js` overrides build-time env vars at runtime
 - **TypeScript Strict Mode** - Enhanced type safety with strict configuration
 - **Hot Module Replacement** - Instant updates during development
 
-## � Documentation
+## Documentation
 
 > [!TIP]
 >
@@ -99,7 +93,7 @@ React + TypeScript + Vite + TanStack Router + Mantine UI Template
 > - [Docker](https://www.docker.com/get-started/) _(optional, for SonarQube)_
 > - [Docker Compose](https://docs.docker.com/compose/) _(optional)_
 
-### 🔺 Using This Template
+### Using This Template
 
 #### Option 1: Use GitHub Template (Recommended)
 
@@ -124,7 +118,7 @@ git add .
 git commit -m "feat: initial commit from template"
 ```
 
-### 🔺 Local Development Setup
+### Local Development Setup
 
 ```shell
 # Install dependencies
@@ -142,7 +136,7 @@ pnpm dev
 
 The application will be available at `http://localhost:5173`
 
-### ⚙️ Runtime Configuration
+### Runtime Configuration
 
 This project supports overriding build-time env vars at runtime via `public/config.js`. Useful for containerized deployments where you don't want to rebuild per environment.
 
@@ -153,7 +147,7 @@ cp public/config.js.example public/config.js
 
 `public/config.js` is loaded before the app bundle and sets values on `window.*`, which take precedence over `VITE_*` build-time variables. Do **not** commit secrets here.
 
-### 🎨 Template Customization
+### Template Customization
 
 After creating your project from this template, you'll want to customize it:
 
@@ -191,7 +185,7 @@ After creating your project from this template, you'll want to customize it:
 - [ ] Update SonarQube configuration in `sonar-project.properties`
 - [ ] Set up deployment targets in GitHub Actions workflows
 
-### 📃 Available Scripts
+### Available Scripts
 
 | Command                   | Description                                       |
 | ------------------------- | ------------------------------------------------- |
@@ -228,7 +222,7 @@ After creating your project from this template, you'll want to customize it:
 | `pnpm cleanup:all`        | Full cleanup including node_modules               |
 | `pnpm release`            | Automate versioning and changelog generation      |
 
-### 🏗️ **Feature-Sliced Design Architecture**
+### **Feature-Sliced Design Architecture**
 
 This project follows **Feature-Sliced Design (FSD)** methodology for scalable frontend architecture.
 
@@ -251,12 +245,12 @@ src/
 └── types/          # Global type declarations (locales, reset)
 ```
 
-### 📚 **Architecture Documentation**
+### **Architecture Documentation**
 
-- 📚 [**API Documentation**](docs/api/README.md)
-- 📖 [**Architecture Overview**](docs/architecture/README.md)
-- 🚀 [**Deployment Guide**](docs/deployment/README.md)
-- 🙏 [**Contributing Guidelines**](.github/CONTRIBUTING.md)
+- [**API Documentation**](docs/api/README.md)
+- [**Architecture Overview**](docs/architecture/README.md)
+- [**Deployment Guide**](docs/deployment/README.md)
+- [**Contributing Guidelines**](.github/CONTRIBUTING.md)
 
 ### Environment Variables
 
@@ -265,11 +259,11 @@ src/
 | `VITE_API_SERVER_URL` | Backend API base URL                 | `http://localhost:8080/api` |
 | `VITE_LOG_LEVEL`      | Log level: `silent`, `info`, `debug` | `info`                      |
 
-> Variables can be overridden at runtime via `public/config.js` without rebuilding. See [Runtime Configuration](#️-runtime-configuration).
+> Variables can be overridden at runtime via `public/config.js` without rebuilding. See [Runtime Configuration](#runtime-configuration).
 
 ---
 
-## 🧪 E2E Testing (Playwright)
+## E2E Testing (Playwright)
 
 - Install browsers (first time): `pnpm playwright:install`
 - Run tests: `pnpm e2e`
@@ -282,7 +276,7 @@ Locally runs Chromium only by default. Firefox and WebKit are added in CI or whe
 The dev server is auto-started by Playwright via `webServer` in `playwright.config.ts`.
 CI runs Playwright on PRs/pushes via `.github/workflows/build-nodejs-project.yml`.
 
-## 🌍 Internationalization
+## Internationalization
 
 Supported locales: **English** (`en`), **Russian** (`ru`), **Italian** (`it`).
 
@@ -297,21 +291,21 @@ pnpm messages:extract
 pnpm messages:compile
 ```
 
-## 📆 Changelog
+## Changelog
 
 Conventional changelog located [here](CHANGELOG.md).
 
-## 🙏 Community & Contributions
+## Community & Contributions
 
 Please follow [Contributing](.github/CONTRIBUTING.md) page.
 
-## 📙 Code of Conduct
+## Code of Conduct
 
 Please follow [Code of Conduct](.github/CODE_OF_CONDUCT.md) page.
 
 <a name="license"></a>
 
-## 📑 License
+## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
 
