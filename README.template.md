@@ -1,4 +1,4 @@
-# Project Name 🚀
+# Project Name
 
 <!-- TEMPLATE: This README.template.md is a starter template. Copy parts into your real README.md and replace placeholders. -->
 
@@ -27,11 +27,11 @@
 
 </details>
 
-## :beginner: About
+## About
 
 Add a detailed introduction about the project here, everything you want the reader to know.
 
-## 📚 Documentation
+## Documentation
 
 - [API Documentation](docs/api/README.md)
 - [Architecture Overview](docs/architecture/README.md)
@@ -41,7 +41,7 @@ Add a detailed introduction about the project here, everything you want the read
 ---
 
 <details>
-  <summary><strong>✅ Pre-publish checklist (remove in final README)</strong></summary>
+  <summary><strong>Pre-publish checklist (remove in final README)</strong></summary>
 
 - [ ] Title updated and logo added
 - [ ] Badges added (CI, tests, coverage, license)
@@ -57,7 +57,7 @@ Add a detailed introduction about the project here, everything you want the read
 
 ---
 
-## 🧩 Boilerplate Architecture
+## Boilerplate Architecture
 
 - FSD boundaries with public API barrels
 - Typed forms, notifications, modals, and devtools
@@ -80,7 +80,7 @@ cp public/config.js.example public/config.js
 
 Values set on `window.*` in `public/config.js` take precedence over build-time variables. Do **not** commit secrets.
 
-## 🌍 Internationalization
+## Internationalization
 
 Supported locales are defined in `lingui.config.ts`. Default: `en`.
 
